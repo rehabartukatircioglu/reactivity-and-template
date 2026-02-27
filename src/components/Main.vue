@@ -1,24 +1,46 @@
-<script setup></script>
+<script setup>
+import { ref } from "vue";
+const facts = ref([
+  {
+    adjective: "Lightweight",
+    description: "I am incredibly small and fast! My core library is only.....",
+  },
+  {
+    adjective: "Approachable",
+    description:
+      "East to learn and use, even for beginners. I have a gentle learnig curve, clear documentation, and a supportive community.",
+  },
+  {
+    adjective: "Versatile",
+    description:
+      "I can handle everything from simple interactive elements to complex single-page applications. I'm great for small projects and large-scale applications alike.",
+  },
+]);
+</script>
 
+<!--Nesneleri array içinden alıyor-->
 <template>
   <main>
     <section>
-      <h2>I'm <span class="highlight">Lightweight</span></h2>
-      <p>I am incredibly small and fast! My core library is only.....</p>
+      <h2>
+        I'm <span class="highlight">{{ facts[0].adjective }}</span>
+      </h2>
+      <p>{{ facts[0].description }}</p>
     </section>
     <section>
-      <h2>I'm <span class="highlight">Approachable</span></h2>
+      <h2>
+        I'm <span class="highlight">{{ facts[1].adjective }}</span>
+      </h2>
       <p>
-        East to learn and use, even for beginners. I have a gentle learnig
-        curve, clear documentation, and a supportive community.
+        {{ facts[1].description }}
       </p>
     </section>
     <section>
-      <h2>I'm <span class="highlight">Versatile</span></h2>
+      <h2>
+        I'm <span class="highlight">{{ facts[2].adjective }}</span>
+      </h2>
       <p>
-        I can handle everything from simple interactive elements to complex
-        single-page applications. I'm great for small projects and large-scale
-        applications alike.
+        {{ facts[2].description }}
       </p>
     </section>
   </main>
